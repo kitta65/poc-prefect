@@ -22,5 +22,14 @@ def main() -> list[str]:
     return results
 
 
+@flow
+def beep():
+    bazz()
+    print("boop")
+
+@flow
+def bazz():
+    print("bazz")
+
 if __name__ == "__main__":
-    main()
+    beep()
